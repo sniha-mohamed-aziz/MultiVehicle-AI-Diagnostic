@@ -1,0 +1,57 @@
+brand,model,year_from,year_to,fuel_type,engine_type,displacement_cc,cylinders
+BMW,3 Series,2012,2026,Petrol,Inline-4,1998,4
+BMW,3 Series,2012,2026,Diesel,Inline-4,1995,4
+BMW,5 Series,2017,2026,Petrol,Inline-4,1998,4
+BMW,5 Series,2017,2026,Diesel,Inline-4,1995,4
+Mercedes-Benz,A-Class,2018,2026,Petrol,Inline-4,1332,4
+Mercedes-Benz,A-Class,2018,2022,Diesel,Inline-4,1461,4
+Mercedes-Benz,E-Class,2016,2026,Diesel,Inline-4,1950,4
+Peugeot,208,2012,2026,Petrol,Inline-3,1199,3
+Peugeot,208,2012,2019,Diesel,Inline-4,1560,4
+Peugeot,208,2019,2026,Diesel,Inline-4,1499,4
+Peugeot,308,2013,2026,Petrol,Inline-3,1199,3
+Peugeot,308,2013,2019,Diesel,Inline-4,1560,4
+Peugeot,308,2018,2026,Diesel,Inline-4,1499,4
+Renault,Clio,2012,2019,Petrol,Inline-3,898,3
+Renault,Clio,2019,2026,Petrol,Inline-3,999,3
+Renault,Clio,2012,2023,Diesel,Inline-4,1461,4
+Renault,Megane,2018,2026,Petrol,Inline-4,1333,4
+Renault,Megane,2016,2023,Diesel,Inline-4,1461,4
+Renault,Captur,2019,2026,Petrol,Inline-3,999,3
+Renault,Captur,2013,2022,Diesel,Inline-4,1461,4
+Volkswagen,Golf,2017,2026,Petrol,Inline-3,999,3
+Volkswagen,Golf,2017,2026,Petrol,Inline-4,1498,4
+Volkswagen,Golf,2013,2026,Diesel,Inline-4,1968,4
+Volkswagen,Golf,2013,2020,Diesel,Inline-4,1598,4
+Volkswagen,Polo,2017,2026,Petrol,Inline-3,999,3
+Volkswagen,Polo,2014,2020,Diesel,Inline-4,1598,4
+Volkswagen,Tiguan,2018,2026,Petrol,Inline-4,1498,4
+Volkswagen,Tiguan,2016,2026,Diesel,Inline-4,1968,4
+Audi,A3,2013,2019,Petrol,Inline-4,1395,4
+Audi,A3,2017,2026,Petrol,Inline-4,1498,4
+Audi,A3,2013,2026,Diesel,Inline-4,1968,4
+Audi,A4,2015,2026,Petrol,Inline-4,1984,4
+Audi,A4,2015,2026,Diesel,Inline-4,1968,4
+Toyota,Corolla,2018,2026,Petrol,Inline-4,1197,4
+Toyota,Corolla,2019,2026,Hybrid,Inline-4,1798,4
+Toyota,Corolla,2019,2026,Hybrid,Inline-4,1987,4
+Toyota,Yaris,2020,2026,Hybrid,Inline-3,1490,3
+Toyota,Hilux,2015,2026,Diesel,Inline-4,2393,4
+Toyota,Hilux,2015,2026,Diesel,Inline-4,2755,4
+Ford,Focus,2012,2025,Petrol,Inline-3,999,3
+Ford,Focus,2014,2025,Petrol,Inline-4,1499,4
+Ford,Focus,2018,2025,Diesel,Inline-4,1499,4
+Ford,Fiesta,2013,2023,Petrol,Inline-3,999,3
+Ford,Fiesta,2015,2019,Diesel,Inline-4,1499,4
+Citroen,C3,2016,2026,Petrol,Inline-3,1199,3
+Citroen,C3,2016,2019,Diesel,Inline-4,1560,4
+Citroen,C3,2018,2026,Diesel,Inline-4,1499,4
+Dacia,Sandero,2013,2020,Petrol,Inline-3,898,3
+Dacia,Sandero,2020,2026,Petrol,Inline-3,999,3
+Dacia,Duster,2010,2023,Diesel,Inline-4,1461,4
+Dacia,Duster,2020,2026,Petrol,Inline-3,999,3
+Hyundai,Accent,2011,2022,Petrol,Inline-4,1368,4
+Hyundai,Accent,2011,2022,Petrol,Inline-4,1591,4
+Kia,Picanto,2017,2026,Petrol,Inline-3,998,3
+Kia,Rio,2011,2023,Petrol,Inline-4,1248,4
+Demo,Khronos CarConcept (3D test asset),2024,2026,Petrol,Inline-4,1600,4

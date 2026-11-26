@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.db
+backend/storage/reports/*.pdf
+node_modules/
+dist/
+.pytest_cache/
+
+# --- secrets: never commit ---
+*service-account*.json
+*firebase-adminsdk*.json
+serviceAccount*.json
+backend/.env
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# --- build artifacts ---
+.pio/
+

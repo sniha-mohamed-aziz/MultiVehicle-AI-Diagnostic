@@ -1,0 +1,372 @@
+{
+  "protocol": "chronological",
+  "split": "60/20/20 per vehicle; chronological = later part is evaluated, interleaved = 200-row chunks assigned round-robin",
+  "vehicles": {
+    "healthy_A": {
+      "rows": 20126,
+      "eval_windows": 401,
+      "false_alarm_rate": 0.4613,
+      "per_target_false_alarm": {
+        "LOAD_PCT": 0.0848,
+        "MAP": 0.0499,
+        "MAF": 0.0748,
+        "FRP": 0.0075,
+        "VPWR": 0.2893,
+        "IAT": 0.2643,
+        "ECT": 0.202
+      },
+      "injected": {
+        "MAF_low (dirty/failed MAF)": {
+          "-0.1": {
+            "detected_windows": 0.424,
+            "culprit_named_when_alarm": 0.053
+          },
+          "-0.2": {
+            "detected_windows": 0.516,
+            "culprit_named_when_alarm": 0.29
+          },
+          "-0.4": {
+            "detected_windows": 0.85,
+            "culprit_named_when_alarm": 0.639
+          }
+        },
+        "MAP_low (boost/leak)": {
+          "-0.1": {
+            "detected_windows": 0.534,
+            "culprit_named_when_alarm": 0.266
+          },
+          "-0.2": {
+            "detected_windows": 0.868,
+            "culprit_named_when_alarm": 0.56
+          },
+          "-0.4": {
+            "detected_windows": 1.0,
+            "culprit_named_when_alarm": 0.723
+          }
+        },
+        "FRP_low (rail pressure loss)": {
+          "-0.1": {
+            "detected_windows": 0.489,
+            "culprit_named_when_alarm": 0.005
+          },
+          "-0.2": {
+            "detected_windows": 0.499,
+            "culprit_named_when_alarm": 0.01
+          },
+          "-0.4": {
+            "detected_windows": 0.509,
+            "culprit_named_when_alarm": 0.034
+          }
+        },
+        "LOAD_high": {
+          "0.1": {
+            "detected_windows": 0.469,
+            "culprit_named_when_alarm": 0.128
+          },
+          "0.2": {
+            "detected_windows": 0.519,
+            "culprit_named_when_alarm": 0.178
+          },
+          "0.4": {
+            "detected_windows": 0.608,
+            "culprit_named_when_alarm": 0.283
+          }
+        },
+        "VPWR_drop (charging)": {
+          "-0.5": {
+            "detected_windows": 1.0,
+            "culprit_named_when_alarm": 1.0
+          },
+          "-1.0": {
+            "detected_windows": 1.0,
+            "culprit_named_when_alarm": 1.0
+          },
+          "-2.0": {
+            "detected_windows": 1.0,
+            "culprit_named_when_alarm": 1.0
+          }
+        },
+        "IAT_bias": {
+          "5.0": {
+            "detected_windows": 0.549,
+            "culprit_named_when_alarm": 0.5
+          },
+          "10.0": {
+            "detected_windows": 0.963,
+            "culprit_named_when_alarm": 0.725
+          },
+          "20.0": {
+            "detected_windows": 1.0,
+            "culprit_named_when_alarm": 0.99
+          }
+        },
+        "ECT_bias": {
+          "5.0": {
+            "detected_windows": 0.481,
+            "culprit_named_when_alarm": 0.041
+          },
+          "10.0": {
+            "detected_windows": 0.526,
+            "culprit_named_when_alarm": 0.038
+          },
+          "20.0": {
+            "detected_windows": 0.569,
+            "culprit_named_when_alarm": 0.035
+          }
+        }
+      }
+    },
+    "healthy_B": {
+      "rows": 5487,
+      "eval_windows": 108,
+      "false_alarm_rate": 0.1204,
+      "per_target_false_alarm": {
+        "LOAD_PCT": 0.0185,
+        "MAP": 0.0093,
+        "MAF": 0.0093,
+        "FRP": 0.0,
+        "VPWR": 0.0463,
+        "IAT": 0.0,
+        "ECT": 0.037
+      },
+      "injected": {
+        "MAF_low (dirty/failed MAF)": {
+          "-0.1": {
+            "detected_windows": 0.12,
+            "culprit_named_when_alarm": 0.0
+          },
+          "-0.2": {
+            "detected_windows": 0.13,
+            "culprit_named_when_alarm": 0.0
+          },
+          "-0.4": {
+            "detected_windows": 0.167,
+            "culprit_named_when_alarm": 0.278
+          }
+        },
+        "MAP_low (boost/leak)": {
+          "-0.1": {
+            "detected_windows": 0.13,
+            "culprit_named_when_alarm": 0.0
+          },
+          "-0.2": {
+            "detected_windows": 0.139,
+            "culprit_named_when_alarm": 0.067
+          },
+          "-0.4": {
+            "detected_windows": 0.731,
+            "culprit_named_when_alarm": 0.823
+          }
+        },
+        "FRP_low (rail pressure loss)": {
+          "-0.1": {
+            "detected_windows": 0.13,
+            "culprit_named_when_alarm": 0.071
+          },
+          "-0.2": {
+            "detected_windows": 0.13,
+            "culprit_named_when_alarm": 0.071
+          },
+          "-0.4": {
+            "detected_windows": 0.176,
+            "culprit_named_when_alarm": 0.211
+          }
+        },
+        "LOAD_high": {
+          "0.1": {
+            "detected_windows": 0.148,
+            "culprit_named_when_alarm": 0.312
+          },
+          "0.2": {
+            "detected_windows": 0.176,
+            "culprit_named_when_alarm": 0.474
+          },
+          "0.4": {
+            "detected_windows": 0.278,
+            "culprit_named_when_alarm": 0.633
+          }
+        },
+        "VPWR_drop (charging)": {
+          "-0.5": {
+            "detected_windows": 1.0,
+            "culprit_named_when_alarm": 1.0
+          },
+          "-1.0": {
+            "detected_windows": 1.0,
+            "culprit_named_when_alarm": 1.0
+          },
+          "-2.0": {
+            "detected_windows": 1.0,
+            "culprit_named_when_alarm": 1.0
+          }
+        },
+        "IAT_bias": {
+          "5.0": {
+            "detected_windows": 0.194,
+            "culprit_named_when_alarm": 0.048
+          },
+          "10.0": {
+            "detected_windows": 0.25,
+            "culprit_named_when_alarm": 0.296
+          },
+          "20.0": {
+            "detected_windows": 0.657,
+            "culprit_named_when_alarm": 0.704
+          }
+        },
+        "ECT_bias": {
+          "5.0": {
+            "detected_windows": 0.176,
+            "culprit_named_when_alarm": 0.211
+          },
+          "10.0": {
+            "detected_windows": 0.148,
+            "culprit_named_when_alarm": 0.125
+          },
+          "20.0": {
+            "detected_windows": 0.185,
+            "culprit_named_when_alarm": 0.15
+          }
+        }
+      }
+    },
+    "healthy_C": {
+      "rows": 21488,
+      "eval_windows": 428,
+      "false_alarm_rate": 0.8668,
+      "per_target_false_alarm": {
+        "LOAD_PCT": 0.4042,
+        "MAP": 0.3318,
+        "MAF": 0.1846,
+        "FRP": 0.6192,
+        "VPWR": 0.0047,
+        "IAT": 0.1682,
+        "ECT": 0.0
+      },
+      "injected": {
+        "MAF_low (dirty/failed MAF)": {
+          "-0.1": {
+            "detected_windows": 0.869,
+            "culprit_named_when_alarm": 0.019
+          },
+          "-0.2": {
+            "detected_windows": 0.876,
+            "culprit_named_when_alarm": 0.059
+          },
+          "-0.4": {
+            "detected_windows": 0.93,
+            "culprit_named_when_alarm": 0.239
+          }
+        },
+        "MAP_low (boost/leak)": {
+          "-0.1": {
+            "detected_windows": 1.0,
+            "culprit_named_when_alarm": 0.869
+          },
+          "-0.2": {
+            "detected_windows": 1.0,
+            "culprit_named_when_alarm": 0.984
+          },
+          "-0.4": {
+            "detected_windows": 1.0,
+            "culprit_named_when_alarm": 1.0
+          }
+        },
+        "FRP_low (rail pressure loss)": {
+          "-0.1": {
+            "detected_windows": 0.984,
+            "culprit_named_when_alarm": 0.869
+          },
+          "-0.2": {
+            "detected_windows": 1.0,
+            "culprit_named_when_alarm": 0.949
+          },
+          "-0.4": {
+            "detected_windows": 0.995,
+            "culprit_named_when_alarm": 0.953
+          }
+        },
+        "LOAD_high": {
+          "0.1": {
+            "detected_windows": 0.893,
+            "culprit_named_when_alarm": 0.175
+          },
+          "0.2": {
+            "detected_windows": 0.944,
+            "culprit_named_when_alarm": 0.332
+          },
+          "0.4": {
+            "detected_windows": 0.993,
+            "culprit_named_when_alarm": 0.456
+          }
+        },
+        "VPWR_drop (charging)": {
+          "-0.5": {
+            "detected_windows": 0.963,
+            "culprit_named_when_alarm": 0.066
+          },
+          "-1.0": {
+            "detected_windows": 1.0,
+            "culprit_named_when_alarm": 0.47
+          },
+          "-2.0": {
+            "detected_windows": 1.0,
+            "culprit_named_when_alarm": 0.654
+          }
+        },
+        "IAT_bias": {
+          "5.0": {
+            "detected_windows": 0.967,
+            "culprit_named_when_alarm": 0.28
+          },
+          "10.0": {
+            "detected_windows": 0.986,
+            "culprit_named_when_alarm": 0.28
+          },
+          "20.0": {
+            "detected_windows": 1.0,
+            "culprit_named_when_alarm": 0.294
+          }
+        },
+        "ECT_bias": {
+          "5.0": {
+            "detected_windows": 0.874,
+            "culprit_named_when_alarm": 0.003
+          },
+          "10.0": {
+            "detected_windows": 0.932,
+            "culprit_named_when_alarm": 0.025
+          },
+          "20.0": {
+            "detected_windows": 0.949,
+            "culprit_named_when_alarm": 0.025
+          }
+        }
+      }
+    }
+  },
+  "mean_false_alarm_rate": 0.4828,
+  "mean_detection": {
+    "MAF_low (dirty/failed MAF) @ -0.1": 0.471,
+    "MAF_low (dirty/failed MAF) @ -0.2": 0.507,
+    "MAF_low (dirty/failed MAF) @ -0.4": 0.649,
+    "MAP_low (boost/leak) @ -0.1": 0.554,
+    "MAP_low (boost/leak) @ -0.2": 0.669,
+    "MAP_low (boost/leak) @ -0.4": 0.91,
+    "FRP_low (rail pressure loss) @ -0.1": 0.534,
+    "FRP_low (rail pressure loss) @ -0.2": 0.543,
+    "FRP_low (rail pressure loss) @ -0.4": 0.56,
+    "LOAD_high @ 0.1": 0.503,
+    "LOAD_high @ 0.2": 0.546,
+    "LOAD_high @ 0.4": 0.626,
+    "VPWR_drop (charging) @ -0.5": 0.988,
+    "VPWR_drop (charging) @ -1.0": 1.0,
+    "VPWR_drop (charging) @ -2.0": 1.0,
+    "IAT_bias @ 5.0": 0.57,
+    "IAT_bias @ 10.0": 0.733,
+    "IAT_bias @ 20.0": 0.886,
+    "ECT_bias @ 5.0": 0.51,
+    "ECT_bias @ 10.0": 0.536,
+    "ECT_bias @ 20.0": 0.567
+  }
+}

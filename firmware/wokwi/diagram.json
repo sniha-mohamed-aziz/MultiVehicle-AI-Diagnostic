@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "author": "AutoDiag Pro",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+
+    { "type": "wokwi-pushbutton", "id": "btnStart", "top": -86, "left": -170, "attrs": { "color": "green", "label": "START/STOP" } },
+    { "type": "wokwi-pushbutton", "id": "btnMode", "top": -86, "left": -70, "attrs": { "color": "blue", "label": "MODE" } },
+    { "type": "wokwi-pushbutton", "id": "btnFaultSel", "top": -86, "left": 30, "attrs": { "color": "yellow", "label": "FAULT SEL" } },
+    { "type": "wokwi-pushbutton", "id": "btnFaultTog", "top": -86, "left": 130, "attrs": { "color": "red", "label": "FAULT ON/OFF" } },
+
+    { "type": "wokwi-potentiometer", "id": "potPedal", "top": 190, "left": -190, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "potAmbient", "top": 190, "left": -80, "attrs": {} },
+
+    { "type": "wokwi-led", "id": "ledRun", "top": 200, "left": 150, "attrs": { "color": "green", "label": "RUN" } },
+    { "type": "wokwi-led", "id": "ledMil", "top": 200, "left": 200, "attrs": { "color": "red", "label": "MIL" } },
+    { "type": "wokwi-led", "id": "ledFault", "top": 200, "left": 250, "attrs": { "color": "yellow", "label": "FAULT" } },
+    { "type": "wokwi-resistor", "id": "rRun", "top": 270, "left": 150, "attrs": { "value": "330" } },
+    { "type": "wokwi-resistor", "id": "rMil", "top": 270, "left": 200, "attrs": { "value": "330" } },
+    { "type": "wokwi-resistor", "id": "rFault", "top": 270, "left": 250, "attrs": { "value": "330" } }
+  ],
+  "connections": [
+    [ "esp:TX0", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX0", "$serialMonitor:TX", "", [] ],
+
+    [ "esp:D13", "btnStart:1.l", "green", [] ],
+    [ "esp:GND.2", "btnStart:2.l", "black", [] ],
+    [ "esp:D14", "btnMode:1.l", "blue", [] ],
+    [ "esp:GND.2", "btnMode:2.l", "black", [] ],
+    [ "esp:D32", "btnFaultSel:1.l", "yellow", [] ],
+    [ "esp:GND.2", "btnFaultSel:2.l", "black", [] ],
+    [ "esp:D33", "btnFaultTog:1.l", "red", [] ],
+    [ "esp:GND.2", "btnFaultTog:2.l", "black", [] ],
+
+    [ "esp:D34", "potPedal:SIG", "orange", [] ],
+    [ "esp:3V3", "potPedal:VCC", "red", [] ],
+    [ "esp:GND.1", "potPedal:GND", "black", [] ],
+    [ "esp:D35", "potAmbient:SIG", "purple", [] ],
+    [ "esp:3V3", "potAmbient:VCC", "red", [] ],
+    [ "esp:GND.1", "potAmbient:GND", "black", [] ],
+
+    [ "esp:D26", "rRun:1", "green", [] ],
+    [ "rRun:2", "ledRun:A", "green", [] ],
+    [ "ledRun:C", "esp:GND.1", "black", [] ],
+    [ "esp:D25", "rMil:1", "red", [] ],
+    [ "rMil:2", "ledMil:A", "red", [] ],
+    [ "ledMil:C", "esp:GND.1", "black", [] ],
+    [ "esp:D27", "rFault:1", "yellow", [] ],
+    [ "rFault:2", "ledFault:A", "yellow", [] ],
+    [ "ledFault:C", "esp:GND.1", "black", [] ]
+  ],
+  "dependencies": {}
+}

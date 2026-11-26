@@ -1,0 +1,9 @@
+{
+  "indexes": [
+    { "collectionGroup": "diagnostics", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "owner_uid", "order": "ASCENDING" }, { "fieldPath": "created_at", "order": "DESCENDING" } ] },
+    { "collectionGroup": "vehicles", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "owner_uid", "order": "ASCENDING" }, { "fieldPath": "created_at", "order": "DESCENDING" } ] },
+    { "collectionGroup": "reports", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "owner_uid", "order": "ASCENDING" }, { "fieldPath": "created_at", "order": "DESCENDING" } ] },
+    { "collectionGroup": "activity_logs", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "uid", "order": "ASCENDING" }, { "fieldPath": "created_at", "order": "DESCENDING" } ] }
+  ],
+  "fieldOverrides": []
+}

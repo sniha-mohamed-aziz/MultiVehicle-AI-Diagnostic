@@ -1,0 +1,211 @@
+{
+  "window": 20,
+  "stride": 10,
+  "n_windows": 15208,
+  "n_features": 60,
+  "dtcs": [
+    "P0069",
+    "P0089",
+    "P0102",
+    "P0107",
+    "P0113",
+    "P0234",
+    "P0403",
+    "P0404",
+    "P0406",
+    "P0562",
+    "P2009",
+    "P2015",
+    "P2562"
+  ],
+  "E0_vehicle_fingerprint": {
+    "hist_gb": 0.9505,
+    "random_forest": 0.9976
+  },
+  "E1_official_split": {
+    "hist_gb": {
+      "per_dtc_f1": {
+        "P0069": 1.0,
+        "P0089": 1.0,
+        "P0102": 0.8748,
+        "P0107": 1.0,
+        "P0113": 0.8748,
+        "P0234": 0.7113,
+        "P0403": 1.0,
+        "P0404": 1.0,
+        "P0406": 0.7113,
+        "P0562": 0.9988,
+        "P2009": 1.0,
+        "P2015": 1.0,
+        "P2562": 0.999
+      },
+      "macro_f1": 0.9362,
+      "binary_balanced_acc": 0.9747
+    },
+    "random_forest": {
+      "per_dtc_f1": {
+        "P0069": 1.0,
+        "P0089": 1.0,
+        "P0102": 0.8551,
+        "P0107": 1.0,
+        "P0113": 0.8551,
+        "P0234": 1.0,
+        "P0403": 1.0,
+        "P0404": 1.0,
+        "P0406": 1.0,
+        "P0562": 1.0,
+        "P2009": 1.0,
+        "P2015": 1.0,
+        "P2562": 1.0
+      },
+      "macro_f1": 0.9777,
+      "binary_balanced_acc": 0.9931
+    }
+  },
+  "E2_leave_one_vehicle_out_binary": {
+    "hist_gb": {
+      "per_vehicle": {
+        "chevrolet_captiva_2011": {
+          "true": "faulty",
+          "windows": 1992,
+          "share_flagged_faulty": 0.215,
+          "correct_window_share": 0.215
+        },
+        "citroen_berlingo_2014": {
+          "true": "faulty",
+          "windows": 2509,
+          "share_flagged_faulty": 0.298,
+          "correct_window_share": 0.298
+        },
+        "healthy_A": {
+          "true": "healthy",
+          "windows": 2009,
+          "share_flagged_faulty": 1.0,
+          "correct_window_share": 0.0
+        },
+        "healthy_B": {
+          "true": "healthy",
+          "windows": 546,
+          "share_flagged_faulty": 0.434,
+          "correct_window_share": 0.566
+        },
+        "healthy_C": {
+          "true": "healthy",
+          "windows": 2146,
+          "share_flagged_faulty": 1.0,
+          "correct_window_share": 0.0
+        },
+        "kia_sportage_2017": {
+          "true": "faulty",
+          "windows": 3482,
+          "share_flagged_faulty": 0.115,
+          "correct_window_share": 0.115
+        },
+        "peugeot_2008_2022": {
+          "true": "faulty",
+          "windows": 2017,
+          "share_flagged_faulty": 0.953,
+          "correct_window_share": 0.953
+        },
+        "peugeot_expert_2014": {
+          "true": "faulty",
+          "windows": 507,
+          "share_flagged_faulty": 0.105,
+          "correct_window_share": 0.105
+        }
+      },
+      "pooled_balanced_acc": 0.2018,
+      "pooled_auc": 0.1877,
+      "vehicle_level_correct": "2/8"
+    },
+    "random_forest": {
+      "per_vehicle": {
+        "chevrolet_captiva_2011": {
+          "true": "faulty",
+          "windows": 1992,
+          "share_flagged_faulty": 0.219,
+          "correct_window_share": 0.219
+        },
+        "citroen_berlingo_2014": {
+          "true": "faulty",
+          "windows": 2509,
+          "share_flagged_faulty": 0.337,
+          "correct_window_share": 0.337
+        },
+        "healthy_A": {
+          "true": "healthy",
+          "windows": 2009,
+          "share_flagged_faulty": 1.0,
+          "correct_window_share": 0.0
+        },
+        "healthy_B": {
+          "true": "healthy",
+          "windows": 546,
+          "share_flagged_faulty": 0.597,
+          "correct_window_share": 0.403
+        },
+        "healthy_C": {
+          "true": "healthy",
+          "windows": 2146,
+          "share_flagged_faulty": 1.0,
+          "correct_window_share": 0.0
+        },
+        "kia_sportage_2017": {
+          "true": "faulty",
+          "windows": 3482,
+          "share_flagged_faulty": 0.406,
+          "correct_window_share": 0.406
+        },
+        "peugeot_2008_2022": {
+          "true": "faulty",
+          "windows": 2017,
+          "share_flagged_faulty": 0.94,
+          "correct_window_share": 0.94
+        },
+        "peugeot_expert_2014": {
+          "true": "faulty",
+          "windows": 507,
+          "share_flagged_faulty": 0.716,
+          "correct_window_share": 0.716
+        }
+      },
+      "pooled_balanced_acc": 0.2592,
+      "pooled_auc": 0.1442,
+      "vehicle_level_correct": "2/8"
+    }
+  },
+  "E3_cross_vehicle_shared_dtc": {
+    "hist_gb": {
+      "P0113 on peugeot_expert_2014 (trained without it)": {
+        "recall": 0.059
+      },
+      "P0102 on peugeot_expert_2014 (trained without it)": {
+        "recall": 0.059
+      },
+      "false_alarm_on_healthy (model w/o peugeot_expert_2014)": 0.0,
+      "P0113 on citroen_berlingo_2014 (trained without it)": {
+        "recall": 0.0
+      },
+      "P0102 on citroen_berlingo_2014 (trained without it)": {
+        "recall": 0.0
+      },
+      "false_alarm_on_healthy (model w/o citroen_berlingo_2014)": 0.0
+    },
+    "random_forest": {
+      "P0113 on peugeot_expert_2014 (trained without it)": {
+        "recall": 0.012
+      },
+      "P0102 on peugeot_expert_2014 (trained without it)": {
+        "recall": 0.012
+      },
+      "false_alarm_on_healthy (model w/o peugeot_expert_2014)": 0.0,
+      "P0113 on citroen_berlingo_2014 (trained without it)": {
+        "recall": 0.0
+      },
+      "P0102 on citroen_berlingo_2014 (trained without it)": {
+        "recall": 0.0
+      },
+      "false_alarm_on_healthy (model w/o citroen_berlingo_2014)": 0.0
+    }
+  }
+}

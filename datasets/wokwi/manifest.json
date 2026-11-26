@@ -1,0 +1,154 @@
+{
+  "generator": "firmware/wokwi/tools/gen_dataset.py",
+  "synthetic": true,
+  "seed": 1,
+  "sample_period_ms": 500,
+  "files": {
+    "normal_idle": {
+      "samples": 181,
+      "profile": "petrol_1.6_i4",
+      "script": "0:start;0:mode idle",
+      "injected_faults": [],
+      "dtc_stored": [],
+      "sha256": "756d24eaab1710f6099da9d21723304608fa87e922d77de1578c56b59869ed12"
+    },
+    "normal_drive_cycle": {
+      "samples": 361,
+      "profile": "petrol_1.6_i4",
+      "script": "0:start;10:mode accel;25:mode cruise;90:mode decel;130:mode idle;150:mode auto",
+      "injected_faults": [],
+      "dtc_stored": [],
+      "sha256": "29d92239838b4afb8c5da870a07d1067ddd88c4e9c35e70c9bb870f224cd8976"
+    },
+    "hot_day_no_fault": {
+      "samples": 361,
+      "profile": "petrol_1.6_i4",
+      "script": "0:start;0:mode hot",
+      "injected_faults": [],
+      "dtc_stored": [],
+      "sha256": "666aa0fb64eb0a7941eaec8c9e9ea546008860078151af0286244aeb0ae961ab"
+    },
+    "fault_p0300_idle": {
+      "samples": 181,
+      "profile": "petrol_1.6_i4",
+      "script": "0:start;0:mode idle;15:fault P0300",
+      "injected_faults": [
+        "P0300"
+      ],
+      "dtc_stored": [
+        "P0300"
+      ],
+      "sha256": "6c3408395dba751a02b480df965790f48147fbb9289adf658a5aa81459dc7d63"
+    },
+    "fault_p0171_idle": {
+      "samples": 181,
+      "profile": "petrol_1.6_i4",
+      "script": "0:start;0:mode idle;15:fault P0171",
+      "injected_faults": [
+        "P0171"
+      ],
+      "dtc_stored": [
+        "P0171"
+      ],
+      "sha256": "380c157ee182654b14ef6c25303e637bd25312b6f61f0daca77dab163f56b67b"
+    },
+    "fault_p0115_cruise": {
+      "samples": 181,
+      "profile": "petrol_1.6_i4",
+      "script": "0:start;5:mode cruise;20:fault P0115",
+      "injected_faults": [
+        "P0115"
+      ],
+      "dtc_stored": [
+        "P0115"
+      ],
+      "sha256": "6ee2a7f40f0d86ef5dc6d2a892947d6ee061d7d25bf1c80a50eb59bf0880f5fe"
+    },
+    "fault_p0101_cruise": {
+      "samples": 181,
+      "profile": "petrol_1.6_i4",
+      "script": "0:start;5:mode cruise;20:fault P0101",
+      "injected_faults": [
+        "P0101"
+      ],
+      "dtc_stored": [
+        "P0101"
+      ],
+      "sha256": "bb7af5cbadcac0692f5150948645eae582599458d830382ba04fc07f091ba185"
+    },
+    "fault_p0217_cruise": {
+      "samples": 361,
+      "profile": "petrol_1.6_i4",
+      "script": "0:start;5:mode cruise;30:fault P0217",
+      "injected_faults": [
+        "P0217"
+      ],
+      "dtc_stored": [
+        "P0217"
+      ],
+      "sha256": "33f5b85d6390873d7de3dd6e2b80ea8caaaadac34f8b1710016c8cdfff272de8"
+    },
+    "fault_p0120_cruise": {
+      "samples": 181,
+      "profile": "petrol_1.6_i4",
+      "script": "0:start;5:mode cruise;20:fault P0120",
+      "injected_faults": [
+        "P0120"
+      ],
+      "dtc_stored": [
+        "P0120"
+      ],
+      "sha256": "51f88a6d91b7f3fe03ee1e07b0b6da01a721631894b0a07ebf07c3cd8b670c6a"
+    },
+    "multi_p0300_p0171": {
+      "samples": 241,
+      "profile": "petrol_1.6_i4",
+      "script": "0:start;0:mode idle;15:fault P0300;30:fault P0171",
+      "injected_faults": [
+        "P0171",
+        "P0300"
+      ],
+      "dtc_stored": [
+        "P0171",
+        "P0300"
+      ],
+      "sha256": "7adbeb29618c8789e20bc7b22f5aa41ef7bde08a29340c9be0ebd54efca85fed"
+    },
+    "multi_p0101_p0171_p0120": {
+      "samples": 241,
+      "profile": "petrol_1.6_i4",
+      "script": "0:start;5:mode cruise;20:fault P0101;35:fault P0171;50:fault P0120",
+      "injected_faults": [
+        "P0101",
+        "P0120",
+        "P0171"
+      ],
+      "dtc_stored": [
+        "P0101",
+        "P0120",
+        "P0171"
+      ],
+      "sha256": "2455c82cabb39ec1fcf6379fe1aa9d25442ab732471c46fb23fe0f46664b8e02"
+    },
+    "diesel_normal": {
+      "samples": 241,
+      "profile": "diesel_2.0_i4",
+      "script": "0:start;5:mode cruise",
+      "injected_faults": [],
+      "dtc_stored": [],
+      "sha256": "49b9ff4aa9b050861fa6cd2c7cb0fb3bf882759b89c580049c6cf623866ea4d4"
+    },
+    "diesel_p0217": {
+      "samples": 361,
+      "profile": "diesel_2.0_i4",
+      "script": "0:start;5:mode cruise;30:fault P0217",
+      "injected_faults": [
+        "P0217"
+      ],
+      "dtc_stored": [
+        "P0217"
+      ],
+      "sha256": "64f0576c0d228a3c10e3f8368cdaf347dc17d88a5d5b431d322ce77883f5ec14"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "_readme": "Maps 'Brand|Model' to a licensed 3D asset. Models without an entry get a clearly-labelled GENERIC reference body. Entry: \"Brand|Model\": {\"url\": \"/models/x.glb\", \"license\": \"...\", \"yaw_deg\": 90, \"component_map\": {\"engine\": [\"NodeName\"], \"cooling\": [...], \"intake\": [...], \"fuel\": [...], \"exhaust\": [...], \"ecu\": [...]}}. Only mapped components are selectable.",
+  "assets": {
+    "Demo|Khronos CarConcept (3D test asset)": {
+      "url": "/models/car-concept.glb",
+      "license": "CC BY 4.0 - CarConcept by Eric Chadwick, Darmstadt Graphics Group / Khronos Group (glTF-Sample-Assets); optimized with glTF-Transform",
+      "yaw_deg": 90,
+      "component_map": { "engine": ["Engine"] }
+    }
+  }
+}

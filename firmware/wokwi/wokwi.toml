@@ -1,0 +1,8 @@
+[wokwi]
+version = 1
+firmware = '.pio/build/esp32dev/firmware.bin'
+elf = '.pio/build/esp32dev/firmware.elf'
+
+# Exposes the simulated ESP32 serial port on localhost:4000 (RFC 2217) while the simulation runs in VS Code.
+# scripts/ecu_gateway.py --source rfc2217://localhost:4000 reads the JSON stream from it.
+rfc2217ServerPort = 4000
