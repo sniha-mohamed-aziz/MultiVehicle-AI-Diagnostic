@@ -1,7 +1,7 @@
 import { Suspense } from 'react'
 import { NavLink, Outlet, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
-import { Activity, CarFront, FileText, History, LayoutDashboard, LogOut, Settings, ScanLine, UserCircle, Users } from 'lucide-react'
+import { Activity, CarFront, FileText, History, LayoutDashboard, LogOut, Settings, ScanLine, UserCircle, Users, Gauge } from 'lucide-react'
 import { useAuth } from '@/components/auth/AuthProvider'
 import { useAsync, useDocumentMotionFlag, useReducedMotion } from '@/hooks/common'
 import { api } from '@/services/api'
@@ -11,6 +11,7 @@ const NAV = [
   { to: '/', label: 'Dashboard', icon: LayoutDashboard, end: true },
   { to: '/vehicles', label: 'Vehicles', icon: CarFront },
   { to: '/diagnostic', label: 'Diagnostic', icon: ScanLine },
+  { to: '/simulator/3d', label: '3D Simulator', icon: Gauge },
   { to: '/reports', label: 'Reports', icon: FileText },
   { to: '/history', label: 'History', icon: History },
   { to: '/settings', label: 'Settings', icon: Settings },
@@ -61,7 +62,7 @@ function HealthPill() {
 export function AppShell() {
   useDocumentMotionFlag()
   const { isAdmin, mode, signOut } = useAuth()
-  const nav = isAdmin ? [...NAV.slice(0, 5), ADMIN_NAV, NAV[5]] : NAV
+  const nav = isAdmin ? [...NAV.slice(0, 6), ADMIN_NAV, NAV[6]] : NAV
   const loc = useLocation()
   const reduced = useReducedMotion()
   return (
@@ -100,7 +101,7 @@ export function AppShell() {
       </div>
 
       <nav className="no-print glass fixed inset-x-3 bottom-3 z-40 flex justify-around rounded-2xl p-1.5 md:hidden" aria-label="Main (mobile)">
-        {(isAdmin ? [...NAV.slice(0, 4), ADMIN_NAV, NAV[4]] : NAV.slice(0, 5)).map(({ to, label, icon: Icon, end }) => (
+        {(isAdmin ? [...NAV.slice(0, 4), ADMIN_NAV, NAV[5]] : [NAV[0], NAV[1], NAV[2], NAV[3], NAV[6]]).map(({ to, label, icon: Icon, end }) => (
           <NavLink key={to} to={to} end={end} className={({ isActive }) => `flex flex-1 flex-col items-center gap-0.5 rounded-xl py-2 text-[10px] ${isActive ? 'bg-white/10 text-white' : 'text-steel-400'}`}>
             <Icon size={18} />{label}
           </NavLink>
@@ -109,3 +110,6 @@ export function AppShell() {
     </div>
   )
 }
+
+
+

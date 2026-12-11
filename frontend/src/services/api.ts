@@ -97,6 +97,19 @@ export const api = {
   createDiagnostic: (b: CreateDiagnosticBody) => json<Diagnostic>('/diagnostics/', { method: 'POST', body: JSON.stringify(b) }),
   scenarios: () => json<Scenario[]>('/simulation/scenarios'),
   devices: (signal?: AbortSignal) => json<DeviceStatus[]>('/devices/', { signal }),
+
+  // dashboard-controlled simulators (in-process, simulation only)
+  simControlStatus: () => json<any>('/simulator-control/status'),
+  obdSimStart: (b: { scenario: string; mode: string; diesel: boolean; device_id: string; extra_dtc: string[]; interval_s?: number }) =>
+    json<any>('/simulator-control/obd/start', { method: 'POST', body: JSON.stringify(b) }),
+  obdSimUpdate: (b: { scenario?: string; mode?: string; diesel?: boolean; extra_dtc?: string[] }) =>
+    json<any>('/simulator-control/obd/update', { method: 'POST', body: JSON.stringify(b) }),
+  obdSimStop: () => json<any>('/simulator-control/obd/stop', { method: 'POST' }),
+  wokwiSimStart: (b: { mode: string; faults: string[]; device_id: string; interval_s?: number }) =>
+    json<any>('/simulator-control/wokwi/start', { method: 'POST', body: JSON.stringify(b) }),
+  wokwiSimUpdate: (b: { mode?: string; faults?: string[]; clear_dtc?: boolean }) =>
+    json<any>('/simulator-control/wokwi/update', { method: 'POST', body: JSON.stringify(b) }),
+  wokwiSimStop: () => json<any>('/simulator-control/wokwi/stop', { method: 'POST' }),
   deviceSamples: (id: string, limit: number, signal?: AbortSignal) => json<DeviceSamples>(`/devices/${encodeURIComponent(id)}/samples${qs({ limit })}`, { signal }),
   diagnosticFromDevice: (b: FromDeviceBody) => json<Diagnostic>('/diagnostics/from-device', { method: 'POST', body: JSON.stringify(b) }),
   reading: (scenario: string, seq: number, fuel_type: string, signal?: AbortSignal) =>
@@ -117,3 +130,4 @@ export const api = {
     json<AdminUser>(`/admin/users/${encodeURIComponent(uid)}`, { method: 'PATCH', body: JSON.stringify(body) }),
   adminActivity: (limit = 30) => json<ActivityEntry[]>(`/admin/activity${qs({ limit })}`),
 }
+

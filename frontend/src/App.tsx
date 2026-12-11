@@ -20,6 +20,7 @@ const SignUp = lazy(() => import('@/pages/SignUp'))
 const ForgotPassword = lazy(() => import('@/pages/ForgotPassword'))
 const Profile = lazy(() => import('@/pages/Profile'))
 const Users = lazy(() => import('@/pages/Users'))
+const DrivingSimulatorPage = lazy(() => import('@/components/driving-simulator/DrivingSimulator'))
 
 export default function App() {
   return (
@@ -40,6 +41,7 @@ export default function App() {
                 <Route path="vehicles" element={<VehicleSelect />} />
                 <Route path="vehicles/register" element={<Register />} />
                 <Route path="diagnostic" element={<Diagnostic />} />
+                <Route path="simulator/3d" element={<DrivingSimulatorPage />} />
                 <Route path="results/:id" element={<Results />} />
                 <Route path="history" element={<History />} />
                 <Route path="reports" element={<Reports />} />

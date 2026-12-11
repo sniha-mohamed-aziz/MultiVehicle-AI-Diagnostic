@@ -23,4 +23,5 @@ ui-debug.log
 
 # --- build artifacts ---
 .pio/
+*.tsbuildinfo
 

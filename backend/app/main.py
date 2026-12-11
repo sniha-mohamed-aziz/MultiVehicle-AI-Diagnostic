@@ -4,7 +4,7 @@ from contextlib import asynccontextmanager
 from fastapi import APIRouter, FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from app.api.routes import admin, auth, customers, devices, diagnostics, health, reports, simulation, vehicles
+from app.api.routes import admin, auth, customers, devices, diagnostics, health, reports, simulation, simulator_control, vehicles
 from app.core.config import get_settings
 from app.core.errors import register_error_handlers
 from app.core.logging import configure_logging
@@ -46,10 +46,11 @@ def create_app() -> FastAPI:
     register_error_handlers(app)
     api = APIRouter(prefix="/api")
     for r in (health.router, auth.router, admin.router, vehicles.router, customers.router, diagnostics.router, devices.from_device_router, reports.router, simulation.router,
-              devices.router, devices.ingest_router):
+              devices.router, devices.ingest_router, simulator_control.router):
         api.include_router(r)
     app.include_router(api)
     return app
 
 
 app = create_app()
+
